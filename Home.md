@@ -1,6 +1,6 @@
 Welcome to the CheckFin wiki!
 
-Phase 1:
+##Phase 1:
 
 Page 1 : Dashboard 
 
